@@ -1,0 +1,51 @@
+<!doctype html>
+<!-- HTML authored by Codex (project lead). -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090e19">
+  <title>Night Atlas | An invitation to look up</title>
+  <link rel="stylesheet" href="night-atlas.css">
+  <script src="night-atlas.js" defer></script>
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#home">✦ NIGHT ATLAS</a>
+    <nav aria-label="Main navigation">
+      <a href="#discover">Discover</a>
+      <a href="#visit">Visit</a>
+    </nav>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">THE SKY IS STILL A FRONTIER</p>
+        <h1>Look beyond the ordinary.</h1>
+        <p>Escape the city lights and rediscover the universe, one constellation at a time.</p>
+        <a class="button" href="#discover">Explore the night sky →</a>
+      </div>
+      <div class="sky" aria-hidden="true">
+        <div class="orbit"></div><div class="planet"></div>
+      </div>
+    </section>
+    <section id="discover" aria-labelledby="discover-title">
+      <p class="eyebrow">FIELD NOTES / 01</p>
+      <h2 id="discover-title">Three ways to find wonder.</h2>
+      <div class="cards">
+        <article class="card"><span aria-hidden="true">☾</span><h3>Lunar landscapes</h3><p>Trace ancient craters and dramatic shadows along the Moon's terminator.</p></article>
+        <article class="card"><span aria-hidden="true">✷</span><h3>Deep sky</h3><p>Meet distant galaxies, glowing nebulae and the clusters where stars gather.</p></article>
+        <article class="card"><span aria-hidden="true">✧</span><h3>Constellation walks</h3><p>Learn to navigate the sky using patterns passed down through generations.</p></article>
+      </div>
+    </section>
+    <section id="visit">
+      <p class="eyebrow">YOUR NEXT CLEAR NIGHT</p>
+      <h2>Make a little time for infinity.</h2>
+      <p>Get a simple observing tip for your next evening outdoors.</p>
+      <button class="button" id="tip-button" type="button">Reveal a sky tip →</button>
+      <p id="sky-tip" aria-live="polite"></p>
+    </section>
+  </main>
+  <footer><p>✦ NIGHT ATLAS · An imaginary observatory</p><p>Made for curious minds.</p></footer>
+</body>
+</html>
