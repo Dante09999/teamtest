@@ -1,0 +1,24 @@
+/* Integration adjustments authored by Codex. */
+.nav, #discover, #visit, footer {
+  padding-inline: max(1.25rem, calc((100% - 1120px) / 2));
+}
+.nav { gap: 1rem; }
+.nav nav { display: flex; gap: 1.25rem; }
+.nav nav a { white-space: nowrap; }
+.hero-content { position: relative; z-index: 2; padding: 2rem 1.25rem; }
+.hero .eyebrow { color: var(--accent); font-size: .75rem; }
+.sky { pointer-events: none; }
+.sky .orbit { width: 75%; height: 72%; top: 16%; left: 12.5%; }
+.sky .planet { width: 8rem; height: 8rem; right: 12%; top: 19%; background: radial-gradient(circle at 30% 25%, #83e5d7, #215a68 30%, #101426 75%); box-shadow: 0 0 65px #00d4aa33; }
+#discover, #visit { scroll-margin-top: 6rem; }
+#discover h2, #visit h2 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1.5rem; }
+.card > span { display: inline-block; font-size: 2rem; color: var(--accent); margin-bottom: 1rem; }
+.hero p, .card p, footer { color: #a0a0b7; }
+#visit .button { padding: .8rem 1.4rem; background: var(--accent); border: 0; color: var(--bg); font: inherit; cursor: pointer; }
+#sky-tip { margin-top: 1rem; min-height: 3rem; }
+@media (max-width: 40em) {
+  .nav { height: 5rem; }
+  .brand { font-size: 1rem; }
+  .nav nav { gap: .75rem; font-size: .9rem; }
+  .sky .planet { width: 5rem; height: 5rem; top: 15%; }
+}
